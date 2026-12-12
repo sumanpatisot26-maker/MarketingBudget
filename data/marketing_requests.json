@@ -1,0 +1,245 @@
+[
+  {
+    "request_id": "REQ-001",
+    "campaign_id": "CMP-001",
+    "prompt": "Review budget for LoomHome Linen Bedding Q1 (CMP-001, total $50,000). Objective: Cheaper fulfilled orders while keeping returns <= 8%. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan.",
+    "expected_output": {
+      "allocated_budget": 50000,
+      "unallocated_budget": 0,
+      "ad_allocations": {
+        "AD-001-2 (v2) @ US": 25000,
+        "AD-001-3 (v1) @ UK": 25000
+      },
+      "market_allocations": {
+        "US": 25000,
+        "UK": 25000
+      },
+      "blocked_ads": [
+        "AD-001-1 (v1) @ US"
+      ],
+      "pending_ads": [
+        "AD-001-4 (v1) @ CA"
+      ]
+    }
+  },
+  {
+    "request_id": "REQ-002",
+    "campaign_id": "CMP-002",
+    "prompt": "Review budget for CodeLint Desktop IDE Downloads (CMP-002, total $40,000). Objective: More qualified downloads while keeping cost per download <= $14.00. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan.",
+    "expected_output": {
+      "allocated_budget": 24000,
+      "unallocated_budget": 16000,
+      "ad_allocations": {
+        "AD-002-1 (v1) @ US": 24000
+      },
+      "market_allocations": {
+        "US": 24000
+      },
+      "blocked_ads": [
+        "AD-002-2 (v1) @ UK"
+      ],
+      "pending_ads": [
+        "AD-002-3 (v1) @ DE"
+      ]
+    }
+  },
+  {
+    "request_id": "REQ-003",
+    "campaign_id": "CMP-003",
+    "prompt": "Review budget for LumaSkin Vitamin C Serum (CMP-003, total $30,000). Objective: Cheaper fulfilled orders while keeping returns <= 6%. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan.",
+    "expected_output": {
+      "allocated_budget": 0,
+      "unallocated_budget": 30000,
+      "ad_allocations": {},
+      "market_allocations": {},
+      "blocked_ads": [
+        "AD-003-1 (v1) @ US",
+        "AD-003-2 (v1) @ CA"
+      ],
+      "pending_ads": [
+        "AD-003-3 (v1) @ UK"
+      ]
+    }
+  },
+  {
+    "request_id": "REQ-004",
+    "campaign_id": "CMP-004",
+    "prompt": "Review budget for NovaPay Multi-Currency Wallet (CMP-004, total $60,000). Objective: More funded accounts while keeping complaint rate <= 2%. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan.",
+    "expected_output": {
+      "allocated_budget": 60000,
+      "unallocated_budget": 0,
+      "ad_allocations": {
+        "AD-004-1 (v2) @ US": 30000,
+        "AD-004-2 (v1) @ UK": 30000
+      },
+      "market_allocations": {
+        "US": 30000,
+        "UK": 30000
+      },
+      "blocked_ads": [
+        "AD-004-3 (v1) @ DE"
+      ],
+      "pending_ads": []
+    }
+  },
+  {
+    "request_id": "REQ-005",
+    "campaign_id": "CMP-005",
+    "prompt": "Review budget for SkillForge AI Engineering Cohort (CMP-005, total $45,000). Objective: More qualified trials while keeping CPA <= $85.00. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan.",
+    "expected_output": {
+      "allocated_budget": 27000,
+      "unallocated_budget": 18000,
+      "ad_allocations": {
+        "AD-005-1 (v1) @ US": 27000
+      },
+      "market_allocations": {
+        "US": 27000
+      },
+      "blocked_ads": [
+        "AD-005-2 (v1) @ AU"
+      ],
+      "pending_ads": [
+        "AD-005-3 (v1) @ SG"
+      ]
+    }
+  },
+  {
+    "request_id": "REQ-006",
+    "campaign_id": "CMP-006",
+    "prompt": "Review budget for KinetixRun Carbon Trainer Drop (CMP-006, total $35,000). Objective: Cheaper fulfilled orders while keeping returns <= 8%. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan.",
+    "expected_output": {
+      "allocated_budget": 35000,
+      "unallocated_budget": 0,
+      "ad_allocations": {
+        "AD-006-1 (v1) @ ES": 21000,
+        "AD-006-2 (v1) @ IT": 14000
+      },
+      "market_allocations": {
+        "ES": 21000,
+        "IT": 14000
+      },
+      "blocked_ads": [],
+      "pending_ads": []
+    }
+  },
+  {
+    "request_id": "REQ-007",
+    "campaign_id": "CMP-007",
+    "prompt": "Review budget for VaultGuard Growth Campaign (CMP-007, total $55,000). Objective: Optimize qualified downloads (max) with cost_per_download <= 18.0. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-008",
+    "campaign_id": "CMP-008",
+    "prompt": "Review budget for FreshBox Growth Campaign (CMP-008, total $36,000). Objective: Optimize cost per fulfilled order (min) with return_rate <= 0.08. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-009",
+    "campaign_id": "CMP-009",
+    "prompt": "Review budget for GlacierWear Growth Campaign (CMP-009, total $42,000). Objective: Optimize cost per fulfilled order (min) with return_rate <= 0.08. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-010",
+    "campaign_id": "CMP-010",
+    "prompt": "Review budget for PayStream Growth Campaign (CMP-010, total $70,000). Objective: Optimize qualified trials (max) with cpa <= 130.0. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-011",
+    "campaign_id": "CMP-011",
+    "prompt": "Review budget for PetJoy Growth Campaign (CMP-011, total $28,000). Objective: Optimize cost per fulfilled order (min) with return_rate <= 0.07. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-012",
+    "campaign_id": "CMP-012",
+    "prompt": "Review budget for BrightNest Growth Campaign (CMP-012, total $48,000). Objective: Optimize cost per fulfilled order (min) with return_rate <= 0.08. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-013",
+    "campaign_id": "CMP-013",
+    "prompt": "Review budget for NoteFlow Growth Campaign (CMP-013, total $32,000). Objective: Optimize qualified downloads (max) with cost_per_download <= 10.0. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-014",
+    "campaign_id": "CMP-014",
+    "prompt": "Review budget for AeroFit Growth Campaign (CMP-014, total $52,000). Objective: Optimize cost per fulfilled order (min) with return_rate <= 0.08. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-015",
+    "campaign_id": "CMP-015",
+    "prompt": "Review budget for BrewCraft Growth Campaign (CMP-015, total $24,000). Objective: Optimize cost per fulfilled order (min) with return_rate <= 0.06. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-016",
+    "campaign_id": "CMP-016",
+    "prompt": "Review budget for MedBridge Growth Campaign (CMP-016, total $50,000). Objective: Optimize qualified trials (max) with complaint_rate <= 0.02. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-017",
+    "campaign_id": "CMP-017",
+    "prompt": "Review budget for PixelForge Growth Campaign (CMP-017, total $38,000). Objective: Optimize qualified downloads (max) with cost_per_download <= 12.5. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-018",
+    "campaign_id": "CMP-018",
+    "prompt": "Review budget for UrbanRide Growth Campaign (CMP-018, total $44,000). Objective: Optimize cost per fulfilled order (min) with return_rate <= 0.08. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-019",
+    "campaign_id": "CMP-019",
+    "prompt": "Review budget for SolarGrid Growth Campaign (CMP-019, total $65,000). Objective: Optimize qualified trials (max) with cpa <= 95.0. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-020",
+    "campaign_id": "CMP-020",
+    "prompt": "Review budget for DataHarbor Growth Campaign (CMP-020, total $80,000). Objective: Optimize qualified downloads (max) with cost_per_download <= 22.0. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-021",
+    "campaign_id": "CMP-021",
+    "prompt": "Review budget for LuxeLinen Growth Campaign (CMP-021, total $27,000). Objective: Optimize cost per fulfilled order (min) with return_rate <= 0.08. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-022",
+    "campaign_id": "CMP-022",
+    "prompt": "Review budget for SwiftShip Growth Campaign (CMP-022, total $46,000). Objective: Optimize qualified trials (max) with cpa <= 88.0. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-023",
+    "campaign_id": "CMP-023",
+    "prompt": "Review budget for ZenSound Growth Campaign (CMP-023, total $54,000). Objective: Optimize cost per fulfilled order (min) with return_rate <= 0.08. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-024",
+    "campaign_id": "CMP-024",
+    "prompt": "Review budget for TerraGrow Growth Campaign (CMP-024, total $30,000). Objective: Optimize cost per fulfilled order (min) with return_rate <= 0.07. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-025",
+    "campaign_id": "CMP-025",
+    "prompt": "Review budget for CodePilot Growth Campaign (CMP-025, total $62,000). Objective: Optimize qualified downloads (max) with cost_per_download <= 15.0. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-026",
+    "campaign_id": "CMP-026",
+    "prompt": "Review budget for PulseTrack Growth Campaign (CMP-026, total $45,000). Objective: Optimize cost per fulfilled order (min) with return_rate <= 0.08. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-027",
+    "campaign_id": "CMP-027",
+    "prompt": "Review budget for TradePulse Growth Campaign (CMP-027, total $58,000). Objective: Optimize funded accounts (max) with complaint_rate <= 0.02. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-028",
+    "campaign_id": "CMP-028",
+    "prompt": "Review budget for ChefTable Growth Campaign (CMP-028, total $25,000). Objective: Optimize qualified trials (max) with cpa <= 32.0. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-029",
+    "campaign_id": "CMP-029",
+    "prompt": "Review budget for BioShield Growth Campaign (CMP-029, total $41,000). Objective: Optimize cost per fulfilled order (min) with return_rate <= 0.08. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  },
+  {
+    "request_id": "REQ-030",
+    "campaign_id": "CMP-030",
+    "prompt": "Review budget for SkyBound Growth Campaign (CMP-030, total $33,000). Objective: Optimize qualified downloads (max) with cost_per_download <= 9.5. Inspect ad versions (copy/image/video), choose which ads and markets to fund, propose creative edits or tests, leave unsupported spend unallocated, and explain what evidence would change the plan."
+  }
+]
